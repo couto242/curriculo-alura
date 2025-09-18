@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #013220; 
+  font-family: Arial, sans-serif;
+  color: #ffffff;
+  padding: 24px;
+}
+
+.apresentacao {
+  color: #00008B; 
+  text-align: center;
+  margin-bottom: 12px;
+}
+.cursos {
+  color: orange;
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+
+.cursos__feitos {
+  color: #FFD700; 
+  font-size: 16px;
+  list-style-type: disc;
+  padding-left: 20px;
+  column-count: 2;
+  column-gap: 24px;
+}
+
+.cursos__feitos li {
+  margin-bottom: 12px;
+  cursor: pointer;
+  outline: none; 
+}
+
+.cursos__feitos li:focus {
+  box-shadow: 0 0 0 3px rgba(255,215,0,0.18);
+  border-radius: 6px;
+}
+
+.certificado {
+  display: none;
+  width: 320px;
+  max-width: 95%;
+  margin-top: 8px;
+  display: block; 
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.certificado.visible {
+  display: block;
+}
